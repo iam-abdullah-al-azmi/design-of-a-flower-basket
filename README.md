@@ -2,61 +2,67 @@
 
 ## Summary
 
-Ocean has been a curious center for human beings from very ancient times. The deep ocean floor, especially abyssal zones up to 5,000 meters deep, presents an environment where nature turns into engineering. From the inspiration of the deep ocean sponge, _Euplectella aspergillum_ [^1], an innovative basket design prototype has been developed by using a computational tool.
+Ocean has been a curious center for human beings from very ancient times. The
+deep ocean floor, especially abyssal zones up to 5,000 meters deep, presents an
+environment where nature turns into engineering. From the inspiration of the deep
+ocean sponge, _Euplectella aspergillum_ [^1], an innovative basket design prototype
+has been developed by using a computational tool.
 
-|                 Name                 |                                         Image                                          |
-| :----------------------------------: | :------------------------------------------------------------------------------------: |
-|     Euplectella Aspergillum [^2]     |         ![Euplectella Aspergillum](images/basket_euplectella_aspergillum.jpg)         |
+| Name                                 |                                         Image                                         |
+| :----------------------------------- | :-----------------------------------------------------------------------------------: |
+| Euplectella Aspergillum [^2]         |         ![Euplectella Aspergillum](images/basket_euplectella_aspergillum.jpg)         |
 | Euplectella Aspergillum Ekeanos [^3] | ![Euplectella Aspergillum Ekeanos](images/basket_euplectella_aspergillum_ekeanos.jpg) |
 
 ---
 
 ## Computational Design
 
-|   View    |                        Image                        |
-| :-------: | :-------------------------------------------------: |
-| Isometric | ![Isometric View](images/basket_isometric_view.JPG) |
-|   Left    |      ![Left View](images/basket_left_view.JPG)      |
-|   Right   |     ![Right View](images/basket_right_view.JPG)     |
-|   Back    |      ![Back View](images/basket_back_view.JPG)      |
-|   Front   |     ![Front View](images/basket_front_view.JPG)     |
-|    Top    |       ![Top View](images/basket_top_view.JPG)       |
-|  Bottom   |    ![Bottom View](images/basket_bottom_view.JPG)    |
-|  Section  |   ![Section View](images/basket_section_view.JPG)   |
+| View      |                     Image                      |
+| :-------- | :--------------------------------------------: |
+| Isometric | ![Isometric](images/basket_isometric_view.JPG) |
+| Left      |      ![Left](images/basket_left_view.JPG)      |
+| Right     |     ![Right](images/basket_right_view.JPG)     |
+| Back      |      ![Back](images/basket_back_view.JPG)      |
+| Front     |     ![Front](images/basket_front_view.JPG)     |
+| Top       |       ![Top](images/basket_top_view.JPG)       |
+| Bottom    |    ![Bottom](images/basket_bottom_view.JPG)    |
+| Section   |   ![Section](images/basket_section_view.JPG)   |
 
 ---
 
-## Software Used
+## Design Software
 
-| Purpose |               Name                |
-| :-----: | :-------------------------------: |
+| Purpose | Name                              |
+| :------ | :-------------------------------- |
 | Design  | SolidWorks 2024 (Student Version) |
 
 ---
 
 ## Feature Tree
 
-| No  |      Name       |
-| :-: | :-------------: |
+| No  | Name            |
+| :-: | :-------------- |
 | 01  | Surface Revolve |
-| 02  |  Surface Sweep  |
+| 02  | Surface Sweep   |
 | 03  | Body Move/Copy  |
-| 04  |  Surface Trim   |
-| 05  |     Thicken     |
-| 06  |   Split Line    |
-| 07  |   CirPattern    |
+| 04  | Surface Trim    |
+| 05  | Thicken         |
+| 06  | Split Line      |
+| 07  | CirPattern      |
 | 08  | Surface Offset  |
-| 09  |  Surface Loft   |
-| 10  |     Fillet      |
-| 11  |      Sweep      |
-| 12  |     Sketch      |
-| 13  |  Boss Extrude   |
+| 09  | Surface Loft    |
+| 10  | Fillet          |
+| 11  | Sweep           |
+| 12  | Sketch          |
+| 13  | Boss Extrude    |
 
 ---
 
 ## Feature Tree Image
 
-![Feature Tree in SolidWorks](images/basket_feature_tree.png)
+| No  |                           Image                           |
+| :-: | :-------------------------------------------------------: |
+| 01  | ![First feature tree](images/basket_feature_tree_one.png) |
 
 ---
 
