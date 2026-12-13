@@ -1,4 +1,4 @@
-# Concept Design Prototype of a Euplectella aspergillum-Inspired Flower Basket
+# Computational Design of a Euplectella aspergillum-Inspired Flower Basket
 
 ## Summary
 
@@ -8,25 +8,24 @@ environment where nature turns into engineering. From the inspiration of the dee
 ocean sponge, _Euplectella aspergillum_ [^1], an innovative basket design prototype
 has been developed by using a computational tool.
 
-| Name                                 |                             Image                              |
-| :----------------------------------- | :------------------------------------------------------------: |
-| Euplectella Aspergillum [^2]         |     ![Image 01](images/basket_euplectella_aspergillum.jpg)     |
-| Euplectella Aspergillum Ekeanos [^3] | ![Image 02](images/basket_euplectella_aspergillum_ekeanos.jpg) |
+|                    01                    |                    02                    |
+| :--------------------------------------: | :--------------------------------------: |
+| ![One](images/inspiration/image_one.jpg) | ![Two](images/inspiration/image_two.jpg) |
 
 ---
 
 ## Computational Design
 
-| View      |                     Image                      |
-| :-------- | :--------------------------------------------: |
-| Isometric | ![Isometric](images/basket_isometric_view.JPG) |
-| Left      |      ![Left](images/basket_left_view.JPG)      |
-| Right     |     ![Right](images/basket_right_view.JPG)     |
-| Back      |      ![Back](images/basket_back_view.JPG)      |
-| Front     |     ![Front](images/basket_front_view.JPG)     |
-| Top       |       ![Top](images/basket_top_view.JPG)       |
-| Bottom    |    ![Bottom](images/basket_bottom_view.JPG)    |
-| Section   |   ![Section](images/basket_section_view.JPG)   |
+| View      |                           Image                           |
+| :-------- | :-------------------------------------------------------: |
+| Isometric | ![Isometric](images/design/diff_views/isometric_view.JPG) |
+| Left      |      ![Left](images/design/diff_views/left_view.JPG)      |
+| Right     |     ![Right](images/design/diff_views/right_view.JPG)     |
+| Back      |      ![Back](images/design/diff_views/back_view.JPG)      |
+| Front     |     ![Front](images/design/diff_views/front_view.JPG)     |
+| Top       |       ![Top](images/design/diff_views/top_view.JPG)       |
+| Bottom    |    ![Bottom](images/design/diff_views/bottom_view.JPG)    |
+| Section   |   ![Section](images/design/diff_views/section_view.JPG)   |
 
 ---
 
@@ -62,7 +61,7 @@ has been developed by using a computational tool.
 
 | No  |                           Image                           |
 | :-: | :-------------------------------------------------------: |
-| 01  | ![First feature tree](images/basket_feature_tree_one.png) |
+| 01  | ![Feature tree](images/design/feature_tree/image_one.png) |
 
 ---
 
