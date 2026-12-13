@@ -10,7 +10,7 @@ has been developed by using a computational tool.
 
 |                    01                    |                    02                    |
 | :--------------------------------------: | :--------------------------------------: |
-| ![One](images/inspiration/image_one.jpg) | ![Two](images/inspiration/image_two.jpg) |
+| ![One](images/inspiration/image_two.jpg) | ![Two](images/inspiration/image_one.jpg) |
 
 ---
 
