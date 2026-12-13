@@ -8,10 +8,10 @@ environment where nature turns into engineering. From the inspiration of the dee
 ocean sponge, _Euplectella aspergillum_ [^1], an innovative basket design prototype
 has been developed by using a computational tool.
 
-| Name                                 |                                         Image                                         |
-| :----------------------------------- | :-----------------------------------------------------------------------------------: |
-| Euplectella Aspergillum [^2]         |         ![Euplectella Aspergillum](images/basket_euplectella_aspergillum.jpg)         |
-| Euplectella Aspergillum Ekeanos [^3] | ![Euplectella Aspergillum Ekeanos](images/basket_euplectella_aspergillum_ekeanos.jpg) |
+| Name                                 |                             Image                              |
+| :----------------------------------- | :------------------------------------------------------------: |
+| Euplectella Aspergillum [^2]         |     ![Image 01](images/basket_euplectella_aspergillum.jpg)     |
+| Euplectella Aspergillum Ekeanos [^3] | ![Image 02](images/basket_euplectella_aspergillum_ekeanos.jpg) |
 
 ---
 
